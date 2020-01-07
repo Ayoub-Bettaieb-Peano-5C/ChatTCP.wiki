@@ -15,6 +15,16 @@ un processo che vuole inviare un messaggio lo fa uscire dal socket del client sa
 
 ![](https://github.com/Ayoub-Bettaieb-Peano-5C/ChatTCP/blob/master/Socket.jpg)
 
+Il Transmission Control Protocol (**TCP**) è un protocollo di rete a pacchetto di livello di trasporto, appartenente alla suite di protocolli Internet, che si occupa di controllo della trasmissione ovvero rendere affidabile la comunicazione dati in rete tra mittente e destinatario. ![](https://github.com/Ayoub-Bettaieb-Peano-5C/ChatTCP/blob/master/ProtocolloTCP.png)
+
+
 _**InetAddress**_: Rappresenta un indirizzo IP e/o un nome di dominio che risolve in modo trasparente utilizzando un servizio DNS;
+
+_**close()**_: Chiude il socket;
+
+È possibile leggere da file una _linea_ per volta, invece di un _carattere_ per volta. Questo permette anche la lettura di interi, reali, ecc.<br>
+Per poter leggere una linea per volta, è necessario creare un oggetto **BufferedReader** (verrà approfondito con la descrizione delle classi).
+
+
 
 
