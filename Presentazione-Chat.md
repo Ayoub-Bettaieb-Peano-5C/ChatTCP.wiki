@@ -25,6 +25,12 @@ _**close()**_: Chiude il socket;
 È possibile leggere da file una _linea_ per volta, invece di un _carattere_ per volta. Questo permette anche la lettura di interi, reali, ecc.<br>
 Per poter leggere una linea per volta, è necessario creare un oggetto **BufferedReader** (verrà approfondito con la descrizione delle classi).
 
+In entrambi i lati, Client e Server, si dichiara un Socket:
+* Nel **Client** si specifica sia l'indirizzo sia la porta;
+* Nel **Server** si specifica solo la porta;
+
+
+
 
 
 
