@@ -29,6 +29,12 @@ In entrambi i lati, Client e Server, si dichiara un Socket:
 * Nel **Client** si specifica sia l'indirizzo sia la porta;
 * Nel **Server** si specifica solo la porta;
 
+Viene utilizzato un Thread.<br>
+
+**Cos'è un Thread?**<br>
+Un thread è una suddivisione di un processo in due o più filoni o sottoprocessi che vengono eseguiti concorrentemente da un sistema di elaborazione monoprocessore o multiprocessore o multicore.
+
+
 
 
 
