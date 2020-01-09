@@ -10,4 +10,6 @@ Dopodichè si crea il **Thread** che servirà per rimanere in ascolto dal server
 
 ![](https://github.com/Ayoub-Bettaieb-Peano-5C/ChatTCP/blob/master/ThreadClient.PNG)
 
+In caso di Eccezione la comunicazione tra Client e Server non avviene correttamente.
+
 
